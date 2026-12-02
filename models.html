@@ -954,6 +954,28 @@ th.sortable.asc .sort-ico, th.sortable.desc .sort-ico { opacity:1; font-weight:7
     <!-- __MODEL_DAILY_INSERT__ -->
       <div class="news-day">
         <div class="dhead">
+          <span class="ddate">2026-12-02</span>
+          <span class="dbadge">2 条更新</span>
+        </div>
+        <div class="news-item">
+          <span class="cat c-event">调价</span>
+          <div class="body">
+            <h4><a href="https://www.ithome.com/1/035/646.htm" target="_blank" rel="noopener">GLM-5.4 API 上线智谱开放平台，价格与上代模型一致</a></h4>
+            <p>IT之家 12 月 2 日消息，智谱今日宣布，GLM-5.4 API 现已正式上线智谱开放平台，在提供更强性能的同时，价格与上代模型保持一致。上下文：1M输入单价：8 元 / M输出单价：28 元 / M缓存命中：2 元 / M缓存存储：限时免费输入模态：图片、视频、文件、文本据</p>
+            <span class="src">来源：<a href="https://www.ithome.com/1/035/646.htm" target="_blank" rel="noopener">IT之家</a></span>
+          </div>
+        </div>
+        <div class="news-item">
+          <span class="cat c-model">发布</span>
+          <div class="body">
+            <h4><a href="https://www.qbitai.com/2026/12/514239.html" target="_blank" rel="noopener">自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告DriveFoundry</a></h4>
+            <p>车上做决定和车下改模型，可以沿着同一条记录往回查</p>
+            <span class="src">来源：<a href="https://www.qbitai.com/2026/12/514239.html" target="_blank" rel="noopener">量子位</a></span>
+          </div>
+        </div>
+      </div>
+      <div class="news-day">
+        <div class="dhead">
           <span class="ddate">2026-12-01 补充 18:16</span>
           <span class="dbadge">3 条更新</span>
         </div>
@@ -2242,37 +2264,7 @@ th.sortable.asc .sort-ico, th.sortable.desc .sort-ico { opacity:1; font-weight:7
           </div>
         </div>
       </div>
-      <div class="news-day">
-        <div class="dhead">
-          <span class="ddate">2026-10-18 补充 21:37</span>
-          <span class="dbadge">3 条更新</span>
-        </div>
-        <div class="news-item">
-          <span class="cat c-model">发布</span>
-          <div class="body">
-            <h4><a href="https://www.ithome.com/1/014/595.htm" target="_blank" rel="noopener">英伟达优化 Kimi K3 模型推理速度，提升 1.68 倍</a></h4>
-            <p>IT之家 10 月 18 日消息，调研机构 SemiAnalysis 今日发文称，英伟达通过一项上游 vLLM 优化，让 2.8 万亿参数量的 Kimi K3 模型实现 423 tok/s/user（每用户每秒每 Token）的推理速度，对比相同硬件（GB300 NVL72）性能</p>
-            <span class="src">来源：<a href="https://www.ithome.com/1/014/595.htm" target="_blank" rel="noopener">IT之家</a></span>
-          </div>
-        </div>
-        <div class="news-item">
-          <span class="cat c-model">发布</span>
-          <div class="body">
-            <h4><a href="https://www.ithome.com/1/014/587.htm" target="_blank" rel="noopener">DeepSeek API 已支持网页搜索和抓取，单价为每 1000 次成功请求 5 元</a></h4>
-            <p>IT之家 10 月 18 日消息，DeepSeek 今日发布公告，DeepSeek API 现已支持网页搜索与抓取，按请求次数计费，单价为每 1000 次成功请求 5 元。公告称，当前用户在 DeepSeek Harness / Claude Code / Codex 中使用 D</p>
-            <span class="src">来源：<a href="https://www.ithome.com/1/014/587.htm" target="_blank" rel="noopener">IT之家</a></span>
-          </div>
-        </div>
-        <div class="news-item">
-          <span class="cat c-event">调价</span>
-          <div class="body">
-            <h4><a href="http://www.geekpark.net/news/372512" target="_blank" rel="noopener">DeepSeek 新模型上线，价格更低能力更强；传华为将推新品牌「星芒」主打性价比；天文学家发现第一颗绿色恒星｜极客早知</a></h4>
-            <p>DeepSeek V4.1 Flash 新版本上线：许愿式编程一键成真
-10 月 17 日，DeepSeek V4.1 Flash 更新至 V4.1-Flash-1017 版本，官方网页端、APP 与 API 模型已同步变更为新模型。相比上一版本的 DeepSeek V4.1 F</p>
-            <span class="src">来源：<a href="http://www.geekpark.net/news/372512" target="_blank" rel="noopener">极客公园</a></span>
-          </div>
-        </div>
-      </div>
+      
       
       
       
@@ -3457,7 +3449,7 @@ function renderStatBar() {
     { v: MODELS.length, l: '收录模型' },
     { v: Object.keys(vendors).length, l: '覆盖厂商' },
     { v: Object.keys(cats).length, l: '阵营分类' },
-    { v: '2026-12-01', l: '动态更新日期' }
+    { v: '2026-12-02', l: '动态更新日期' }
   ];
   bar.innerHTML = items.map(function (it) {
     return '<div class="stat-item"><div class="sv">' + it.v + '</div><div class="sl">' + it.l + '</div></div>';
