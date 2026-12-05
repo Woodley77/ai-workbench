@@ -1,5 +1,8 @@
 {
   "model": {
+    "http://www.geekpark.net/news/374935": {
+      "processed_at": "2026-12-06T02:28:12+08:00"
+    },
     "https://www.ithome.com/1/037/121.htm": {
       "processed_at": "2026-12-04T18:51:24+08:00"
     },
@@ -601,6 +604,9 @@
     }
   },
   "skills": {
+    "https://www.qbitai.com/2026/12/515122.html": {
+      "processed_at": "2026-12-06T02:28:12+08:00"
+    },
     "https://www.ithome.com/1/035/502.htm": {
       "processed_at": "2026-12-02T15:19:40+08:00"
     },
