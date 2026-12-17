@@ -1,8 +1,8 @@
 {
   "channels": {
     "news": {
-      "last_attempt": "2026-12-17T03:40:44+08:00",
-      "started_at": "2026-12-17T03:40:27+08:00",
+      "last_attempt": "2026-12-17T09:57:17+08:00",
+      "started_at": "2026-12-17T09:57:04+08:00",
       "sources": [
         {
           "name": "量子位",
@@ -52,14 +52,14 @@
       ],
       "source_successes": 8,
       "source_total": 9,
-      "new_links": 10,
+      "new_links": 4,
       "result": "partial",
-      "last_success": "2026-12-17T03:40:44+08:00",
-      "last_new_content": "2026-12-17T03:40:44+08:00"
+      "last_success": "2026-12-17T09:57:17+08:00",
+      "last_new_content": "2026-12-17T09:57:17+08:00"
     },
     "content": {
-      "last_attempt": "2026-12-17T03:40:51+08:00",
-      "started_at": "2026-12-17T03:40:44+08:00",
+      "last_attempt": "2026-12-17T09:57:24+08:00",
+      "started_at": "2026-12-17T09:57:17+08:00",
       "sources": [
         {
           "name": "量子位",
@@ -96,9 +96,9 @@
       "source_total": 6,
       "new_links": 0,
       "result": "partial",
-      "last_success": "2026-12-17T03:40:51+08:00",
+      "last_success": "2026-12-17T09:57:24+08:00",
       "last_new_content": "2026-12-16T17:39:06+08:00"
     }
   },
-  "as_of": "2026-12-17T03:40:51+08:00"
+  "as_of": "2026-12-17T09:57:24+08:00"
 }
