@@ -1,5 +1,8 @@
 {
   "model": {
+    "https://www.ithome.com/1/046/018.htm": {
+      "processed_at": "2026-12-23T09:50:23+08:00"
+    },
     "https://www.ithome.com/1/045/995.htm": {
       "processed_at": "2026-12-23T01:17:02+08:00"
     },
@@ -772,6 +775,9 @@
     }
   },
   "skills": {
+    "https://www.ithome.com/1/046/031.htm": {
+      "processed_at": "2026-12-23T09:50:23+08:00"
+    },
     "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm": {
       "processed_at": "2026-12-15T23:53:59+08:00"
     },
