@@ -1,8 +1,8 @@
 {
   "channels": {
     "news": {
-      "last_attempt": "2027-01-02T01:47:04+08:00",
-      "started_at": "2027-01-02T01:46:47+08:00",
+      "last_attempt": "2027-01-02T10:17:42+08:00",
+      "started_at": "2027-01-02T10:17:31+08:00",
       "sources": [
         {
           "name": "量子位",
@@ -52,19 +52,19 @@
       ],
       "source_successes": 9,
       "source_total": 9,
-      "new_links": 9,
+      "new_links": 2,
       "result": "updated",
-      "last_success": "2027-01-02T01:47:04+08:00",
-      "last_new_content": "2027-01-02T01:47:04+08:00"
+      "last_success": "2027-01-02T10:17:42+08:00",
+      "last_new_content": "2027-01-02T10:17:42+08:00"
     },
     "content": {
-      "last_attempt": "2027-01-02T01:47:14+08:00",
-      "started_at": "2027-01-02T01:47:04+08:00",
+      "last_attempt": "2027-01-02T10:18:07+08:00",
+      "started_at": "2027-01-02T10:17:42+08:00",
       "sources": [
         {
           "name": "量子位",
           "url": "https://www.qbitai.com/feed",
-          "ok": true
+          "ok": false
         },
         {
           "name": "爱范儿",
@@ -92,13 +92,13 @@
           "ok": true
         }
       ],
-      "source_successes": 6,
+      "source_successes": 5,
       "source_total": 6,
       "new_links": 0,
-      "result": "no_change",
-      "last_success": "2027-01-02T01:47:14+08:00",
+      "result": "partial",
+      "last_success": "2027-01-02T10:18:07+08:00",
       "last_new_content": "2027-01-01T10:17:10+08:00"
     }
   },
-  "as_of": "2027-01-02T01:47:14+08:00"
+  "as_of": "2027-01-02T10:18:07+08:00"
 }
